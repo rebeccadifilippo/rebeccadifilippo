@@ -1,11 +1,11 @@
 # Hi, I'm Rebecca Di Filippo
 
-## Master of Applied Science Software Engineering Student | AI/ML & Backend Developer
+## Master of Software Engineering Student | AI/ML & Backend Developer
 
 ---
 
 ## 🚀 About Me
-I am a Master of Applied Science (MASc) student at McMaster University, with an undergraduate degree in Software Engineering. My research and interests are in Artificial Intelligence, Safety, and Autonomous Systems.
+I am a Master of Engineering (M.Eng) student at McMaster University, with an undergraduate degree in Software Engineering. My research and interests are in Artificial Intelligence, Safety, and Autonomous Systems.
 
 ---
 
